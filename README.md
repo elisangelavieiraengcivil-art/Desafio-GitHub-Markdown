@@ -1,5 +1,5 @@
-## Desafio-GitHub-Markdown
-# Check List do Projeto
+# Desafio-GitHub-Markdown
+## Check List do Projeto
 
 1.Criar uma conta no GitHub [ ]
 
